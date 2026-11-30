@@ -1,8 +1,8 @@
 
-let soz = prompt("Напишите слово:");
+let soz = prompt("Напишите слово");
 
-let son1 = prompt("Напишите первое число:");
+let hey1 = prompt("Напишите первое число");
 
-let son2 = prompt("Напишите второе число:");
+let hey2 = prompt("Напишите второе число");
 
-alert(soz.slice(son1, son2) + " вы обрезали это слово");
+alert(soz.slice(hey1, hey2) + " вы обрезали это слово");
